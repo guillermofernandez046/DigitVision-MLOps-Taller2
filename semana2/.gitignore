@@ -1,0 +1,3 @@
+.local/
+release/*.pkl
+.pytest_cache/

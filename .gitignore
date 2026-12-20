@@ -1,0 +1,10 @@
+.venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+/digitvision/
+mlruns/
+mlartifacts/
+*.db*
+/revision_mlflow/
